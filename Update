@@ -1,1 +1,9 @@
-V:1
+{
+  "version": 2,
+  "expire_date": "2026-12-31 23:59:59",
+  "enabled": true,
+  "message": "ETSMROBYO MODZ IS EXPIRED JOIN TELEGRAM",
+  "telegram": "https://t.me/ETSMROBYO_Official",
+  "force_update": false,
+  "min_version": 1
+}
